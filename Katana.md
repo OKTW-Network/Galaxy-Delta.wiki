@@ -1,0 +1,98 @@
+![](https://i.imgur.com/jX9PrbB.png)
+
+| Languages
+| ---------
+| [English](#English)
+| [中文](#中文) 
+
+# English
+## Overview
+Katana is a type of melee weapon, but its use is far more than normal attacks.
+
+## Obtaining
+### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
+* Stick x 2
+* [Steel Ingot](Steel_Ingot) x 3
+* Gold Nugget x 2
+* Stripped Dark Oak Log x 2
+
+## Usage
+### Attacking
+Pressing `attack` when holding a blade of katana, just like the sword from vanilla Minecraft.
+
+### Action/Skill
+_actions of katana are almost configurable, check out the [Config page](Config) for more information._
+
+#### Draw/Store
+Switch the status of katana.  
+Pressing `Sneak` and `Use` While off-hand holding the katana will draw the blade out from scabbard,  
+Pressing `Sneak` and `Use` While off-hand holding the scabbard and main-hand holding the blade will store blade into the scabbard.
+
+#### Stun
+Stun targets in front of you.  
+Pressing `Use` While off-hand holding the scabbard and main-hand holding the blade.
+
+#### Flash
+Flash forward and damage targets on the path.  
+When off-hand holding the katana, draw out the blade and store back quickly.
+
+### Quality (default)
+Type           | Katana |
+:--------------|:------:|
+Attack Damage  |      8 |
+Attack Speed   |      2 |
+Stun Damage    |      0 |
+Stun Cooldown  |     70 |
+Flash Damage   |     12 |
+Flash Cooldown |    120 |
+
+## Trivia
+* The information of katana also document in the advancement window:   
+![](https://i.imgur.com/IcUAZoB.png)
+
+***
+
+# 中文
+## 概觀
+武士刀是一種近戰武器，但它能做到的事遠過於單調的普通攻擊。
+
+## 獲取
+### [高科技合成](Hi-Tech_Crafting_Table)
+* 木棒 x 2
+* [鋼錠](Steel_Ingot) x 3
+* 金粒 x 2
+* 剝皮黑橡木原木 x 2
+
+## 用途
+### 攻擊
+拿著刀按下`攻擊鍵`，就跟 Minecraft 的劍一樣。
+
+### 動作/技能
+_武士刀的動作組幾乎全部都可以被調整，詳細內容請參閱[配置](Config)頁面。_
+
+#### 拔/收刀
+切換武士刀的攻擊狀態。  
+非主要手拿著武士刀時，按下 `蹲下鍵` 和 `使用鍵` 將會把刀從刀鞘中取出，  
+主要手拿著刀，非主要手拿著刀鞘時，按下 `蹲下鍵` 和 `使用鍵` 將會把手中的刀放入刀鞘。
+
+#### 擊暈
+擊暈你前方的目標。  
+主要手拿著刀，非主要手拿著刀鞘時，按下 `使用鍵`。
+
+#### 閃瞬
+向前瞬間移動並傷害路徑上的目標。  
+非主要手拿著武士刀時，拔刀後迅速收回。
+
+### 素質 (預設)
+類型     | 鋼刃   |
+:-------|:------:|
+攻擊傷害 |      8 |
+攻擊速度 |      2 |
+擊暈傷害 |      0 |
+擊暈冷卻 |     70 |
+閃瞬傷害 |     12 |
+閃瞬冷卻 |    120 |
+
+## 小記
+* 進度視窗也有紀錄武士刀的各種資訊:  
+![](https://i.imgur.com/kxyedxF.png)
