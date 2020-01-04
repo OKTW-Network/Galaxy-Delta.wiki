@@ -18,10 +18,10 @@ Katana is a type of melee weapon, but its use is far more than normal attacks.
 
 ## Usage
 ### Attacking
-Pressing `attack` when holding a blade of katana, just like the sword from vanilla Minecraft.
+Pressing `attack` when holding the blade, just like the sword from vanilla Minecraft.
 
 ### Action/Skill
-_actions of katana are almost configurable, check out the [Config page](Config) for more information._
+_Katana actions are almost configurable, check out the [Config page](Config) for more information._
 
 #### Draw/Store
 Switch the status of katana.  
@@ -35,6 +35,9 @@ Pressing `Use` While off-hand holding the scabbard and main-hand holding the bla
 #### Flash
 Flash forward and damage targets on the path.  
 When off-hand holding the katana, draw out the blade and store back quickly.
+
+### Decoration
+Katana can also become a decoration by putting it on the [Katana Showcase](Katana_Showcase).
 
 ### Quality (default)
 Type           | Katana |
@@ -54,9 +57,9 @@ Flash Cooldown |    120 |
 
 # 中文
 ## 概觀
-武士刀是一種近戰武器，但它能做到的事遠過於單調的普通攻擊。
+武士刀是一種近戰武器，但它能做的事遠過於單調的普通攻擊。
 
-## 獲取
+## 取得方式
 ### [高科技合成](Hi-Tech_Crafting_Table)
 * 木棒 x 2
 * [鋼錠](Steel_Ingot) x 3
@@ -71,17 +74,20 @@ Flash Cooldown |    120 |
 _武士刀的動作組幾乎全部都可以被調整，詳細內容請參閱[配置](Config)頁面。_
 
 #### 拔/收刀
-切換武士刀的攻擊狀態。  
+切換攻擊狀態。  
 非主要手拿著武士刀時，按下 `蹲下鍵` 和 `使用鍵` 將會把刀從刀鞘中取出，  
 主要手拿著刀，非主要手拿著刀鞘時，按下 `蹲下鍵` 和 `使用鍵` 將會把手中的刀放入刀鞘。
 
 #### 擊暈
-擊暈你前方的目標。  
+擊暈前方目標。  
 主要手拿著刀，非主要手拿著刀鞘時，按下 `使用鍵`。
 
 #### 閃瞬
 向前瞬間移動並傷害路徑上的目標。  
 非主要手拿著武士刀時，拔刀後迅速收回。
+
+### 擺設裝飾
+將武士刀放置在[武士刀刀架](Katana_Showcase)上，可使武士刀成為一種裝飾。
 
 ### 素質 (預設)
 類型     | 鋼刃   |
