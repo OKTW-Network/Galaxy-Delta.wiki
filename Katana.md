@@ -19,6 +19,9 @@ Katana is a type of melee weapon, but its use is far more than normal attacks.
 * Gold Nugget x 2
 * Stripped Dark Oak Log x 2
 
+### Command
+`/function galaxy:weapon/katana/get/<type>`
+
 ## Usage
 ### Attacking
 Pressing `attack` when holding the blade, just like the sword from vanilla Minecraft.
@@ -69,6 +72,9 @@ Flash Cooldown |    120 |
 * [鋼錠](Steel_Ingot) x 3
 * 金粒 x 2
 * 剝皮黑橡木原木 x 2
+
+### 指令
+`/function galaxy:weapon/katana/get/<樣式>`
 
 ## 用途
 ### 攻擊
