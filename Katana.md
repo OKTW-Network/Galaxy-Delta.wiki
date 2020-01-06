@@ -1,4 +1,4 @@
-![](https://i.imgur.com/EF3uCFt.png)
+![](https://i.imgur.com/qLHj3QC.png)
 
 | Languages
 | ---------
@@ -10,7 +10,7 @@
 ###### English
 # Katana
 ## Overview
-Katana is a type of melee weapon, but its use is far more than normal attacks.
+Katana is a type of melee weapon, its use is far more than normal attacks.
 
 ## Obtaining
 ### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
@@ -64,7 +64,7 @@ Flash Cooldown |    120 |
 ###### 中文
 # 武士刀
 ## 概觀
-武士刀是一種近戰武器，但它能做的事遠過於單調的普通攻擊。
+武士刀是一種近戰武器，它能做的事遠過於單調的普通攻擊。
 
 ## 取得方式
 ### [高科技合成](Hi-Tech_Crafting_Table)
