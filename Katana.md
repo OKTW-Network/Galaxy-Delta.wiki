@@ -6,9 +6,10 @@
 | [中文](#中文)
 
 ---
-
 ###### English
+
 # Katana
+
 ## Overview
 Katana is a type of melee weapon, its use is far more than normal attacks.
 
@@ -59,10 +60,11 @@ Flash Cooldown |    120 |
 * The information of katana also document in the advancement window:   
 ![](https://i.imgur.com/IcUAZoB.png)
 
-***
-
+---
 ###### 中文
+
 # 武士刀
+
 ## 概觀
 武士刀是一種近戰武器，它能做的事遠過於單調的普通攻擊。
 
