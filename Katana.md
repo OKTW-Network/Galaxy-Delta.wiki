@@ -1,4 +1,4 @@
-![](https://i.imgur.com/jX9PrbB.png)
+![](https://i.imgur.com/EF3uCFt.png)
 
 | Languages
 | ---------
