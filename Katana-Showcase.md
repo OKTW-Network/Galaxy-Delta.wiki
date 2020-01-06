@@ -11,7 +11,7 @@
 # Katana Showcase
 
 ## Overview
-Katana Showcase is a decoration entity that can display the katana on it.
+Katana Showcase is a decoration that can display the katana on it.
 
 ## Obtaining
 ### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
