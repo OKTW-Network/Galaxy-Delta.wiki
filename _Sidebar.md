@@ -28,13 +28,13 @@
 # Core/lib
 > maybe someday will be independent.
 
-## Creative Utilities
+## [Creative Utilities](CU)
 ### Technical
 * [Config](CU-Config)
 * [mini-UUID](CU-mini-UUID)
 * [UIPS](CU-UIPS)
 
-## Math
+## [Math](Math)
 ### Technical
 * [Config](Math-Config)
 * [Constants](Math-Constants)
