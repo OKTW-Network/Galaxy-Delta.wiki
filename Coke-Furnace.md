@@ -35,7 +35,7 @@ There's only one recipe for the coke furnace.
 |:-----:|:------------:|
 | Coal  | [Coke](Coke) |
 
-<img src="https://i.imgur.com/RtBzNrW.png" width="50%"/>
+<img src="https://i.imgur.com/aPO0L6U.png" width="50%"/>
 
 ---
 ###### 中文
@@ -67,4 +67,4 @@ There's only one recipe for the coke furnace.
 |:----:|:----:|
 | 煤炭 | 焦炭 |
 
-<img src="https://i.imgur.com/RtBzNrW.png" width="50%"/>
+<img src="https://i.imgur.com/aPO0L6U.png" width="50%"/>
