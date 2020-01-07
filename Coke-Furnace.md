@@ -1,0 +1,60 @@
+<img src="https://i.imgur.com/vr4cCap.png" width="40%"/>
+
+| Languages
+| ---------
+| [English](#English)
+| [中文](#中文)
+
+---
+###### English
+
+# Coke Furnace
+
+## Overview
+Coke furnace is a block used to smelt coal into coke.
+
+## Obtaining
+### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
+* Clay (ball) x 12
+* Sand x 8
+* Furnace x 1
+* Smooth Stone x 1
+
+### Command
+`/function galaxy:block/machine/get/coke_furnace`
+
+## Usage
+Coke furnace is just working like the furnace from vanilla Minecraft, but the coke furnace has only one input slot to fill in with the coal.
+Once the coal placed into the input slot, the coke furnace will start the smelting until the input slot is empty or the output has full.  
+**IMPORTANT!** Coke furnace **can't** automation with hopper or dropper.
+
+## Recipe
+There's only one recipe for the coke furnace.  
+<img src="https://i.imgur.com/RtBzNrW.png" width="30%"/>
+
+---
+###### 中文
+
+# 焦炭爐
+
+## 概觀
+焦炭爐是一種用來將煤炭熔煉成焦炭的方塊。
+
+## 取得方式
+### [高科技合成](Hi-Tech_Crafting_Table)
+* 黏土球 x 12
+* 沙 x 8
+* 熔爐 x 1
+* 平滑石頭 x 1
+
+### 指令
+`/function galaxy:block/machine/get/coke_furnace`
+
+## 用途
+焦炭爐的運作方式幾乎和 Minecraft 熔爐一樣，差別在於焦炭爐只有一個僅能放置煤炭的輸入槽。  
+將煤炭放入輸入槽後，焦炭爐將會開始熔煉直到輸入槽沒有煤炭或者輸出槽被填滿。  
+**注意!** 焦炭爐**無法**利用漏斗或投擲器達成自動化。
+
+## 合成表
+焦炭爐唯有一個合成表。
+<img src="https://i.imgur.com/RtBzNrW.png" width="30%"/>
