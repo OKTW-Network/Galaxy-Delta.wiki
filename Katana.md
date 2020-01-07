@@ -15,10 +15,12 @@ Katana is a type of melee weapon, its use is far more than normal attacks.
 
 ## Obtaining
 ### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
-* Stick x 2
-* [Steel Ingot](Steel_Ingot) x 3
-* Gold Nugget x 2
-* Stripped Dark Oak Log x 2
+Item                       | Quantity |
+:--------------------------|:--------:|
+Stick                      |        2 |
+[Steel Ingot](Steel_Ingot) |        3 |
+Gold Nugget                |        2 |
+Stripped Dark Oak Log      |        2 |
 
 ### Command
 `/function galaxy:weapon/katana/get/<type>`
@@ -70,10 +72,12 @@ Flash Cooldown |    120 |
 
 ## 取得方式
 ### [高科技合成](Hi-Tech_Crafting_Table)
-* 木棒 x 2
-* [鋼錠](Steel_Ingot) x 3
-* 金粒 x 2
-* 剝皮黑橡木原木 x 2
+Item                | 數量 |
+:-------------------|:----:|
+木棒                |    2 |
+[鋼錠](Steel_Ingot) |    3 |
+金粒                |    2 |
+剝皮黑橡木原木       |    2 |
 
 ### 指令
 `/function galaxy:weapon/katana/get/<樣式>`
