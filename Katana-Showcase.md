@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/PAlJau7.png" width="35%"/><img src="https://i.imgur.com/1G1NF03.png" width="35%"/>
+<img src="https://i.imgur.com/PAlJau7.png" width="40%"/><img src="https://i.imgur.com/1G1NF03.png" width="40%"/>
 
 | Languages
 | ---------
