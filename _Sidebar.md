@@ -21,6 +21,10 @@
     * [Pistol](Pistol)
     * [Sniper](Sniper)
 
+## Technical
+* [Config](Config)
+
+
 # Core/lib
 > maybe someday will be independent.
 
