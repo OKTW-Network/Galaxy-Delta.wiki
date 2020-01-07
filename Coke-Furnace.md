@@ -30,7 +30,7 @@ Once the coal placed into the input slot, the coke furnace will start the smelti
 
 ## Recipe
 There's only one recipe for the coke furnace.  
-<img src="https://i.imgur.com/RtBzNrW.png" width="30%"/>
+<img src="https://i.imgur.com/RtBzNrW.png" width="50%"/>
 
 ---
 ###### 中文
@@ -57,4 +57,4 @@ There's only one recipe for the coke furnace.
 
 ## 合成表
 焦炭爐唯有一個合成表。
-<img src="https://i.imgur.com/RtBzNrW.png" width="30%"/>
+<img src="https://i.imgur.com/RtBzNrW.png" width="50%"/>
