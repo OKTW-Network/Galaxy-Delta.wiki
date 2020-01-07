@@ -1,5 +1,5 @@
 # [Galaxy](Galaxy-delta)
-## Blocks
+### Blocks
 * Machine
     * [Hi-Tech Crafting Table](Hi-Tech-Crafting-Table)
     * [Coke Furnace](Coke-Furnace)
@@ -9,11 +9,11 @@
 * Decoration
     * [Katana Showcase](Katana-Showcase)
 
-## Tools
+### Tools
 * [Wrench](Wrench)
 * [Structure Empower](Structure-Empower)
 
-## Weapons
+### Weapons
 * Melee
     * [Katana](Katana)
     * [Energy Saber](Energy-Saber)
@@ -21,7 +21,7 @@
     * [Pistol](Pistol)
     * [Sniper](Sniper)
 
-## Technical
+### Technical
 * [Config](Config)
 
 
