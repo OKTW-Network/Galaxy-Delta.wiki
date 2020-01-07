@@ -9,18 +9,16 @@
 ###### English
 
 # Katana
-
-## Overview
 Katana is a type of melee weapon, its use is far more than normal attacks.
 
 ## Obtaining
 ### [Hi-Tech Crafting](Hi-Tech-Crafting-Table)
-Item                       | Quantity |
-:--------------------------|:--------:|
-Stick                      |        2 |
-[Steel Ingot](Steel-Ingot) |        3 |
-Gold Nugget                |        2 |
-Stripped Dark Oak Log      |        2 |
+| Item                       | Quantity |
+|:---------------------------|:--------:|
+| Stick                      |        2 |
+| [Steel Ingot](Steel-Ingot) |        3 |
+| Gold Nugget                |        2 |
+| Stripped Dark Oak Log      |        2 |
 
 ### Command
 `/function galaxy:weapon/katana/get/<type>`
@@ -49,18 +47,18 @@ When off-hand holding the katana, draw out the blade and store back quickly.
 Katana can also become a decoration by putting it on the [Katana Showcase](Katana-Showcase).
 
 ### Quality (default)
-Type           | Katana |
-:--------------|:------:|
-Attack Damage  |      8 |
-Attack Speed   |      2 |
-Stun Damage    |      0 |
-Stun Cooldown  |     70 |
-Flash Damage   |     12 |
-Flash Cooldown |    120 |
+| Type           | Katana |
+|:---------------|:------:|
+| Attack Damage  |      8 |
+| Attack Speed   |      2 |
+| Stun Damage    |      0 |
+| Stun Cooldown  |     70 |
+| Flash Damage   |     12 |
+| Flash Cooldown |    120 |
 
 ## Trivia
-* The information of katana also document in the advancement window:   
-![](https://i.imgur.com/IcUAZoB.png)
+* The information of katana also document in the advancement window:  
+<img src="https://i.imgur.com/IcUAZoB.png" width="75%"/>
 
 ---
 ###### 中文
@@ -72,12 +70,12 @@ Flash Cooldown |    120 |
 
 ## 取得方式
 ### [高科技合成](Hi-Tech-Crafting-Table)
-Item                | 數量 |
-:-------------------|:----:|
-木棒                |    2 |
-[鋼錠](Steel-Ingot) |    3 |
-金粒                |    2 |
-剝皮黑橡木原木       |    2 |
+| 物品                | 數量 |
+|:--------------------|:----:|
+| 木棒                |    2 |
+| [鋼錠](Steel-Ingot) |    3 |
+| 金粒                |    2 |
+| 剝皮黑橡木原木       |    2 |
 
 ### 指令
 `/function galaxy:weapon/katana/get/<樣式>`
@@ -106,15 +104,15 @@ _武士刀的動作組幾乎全部都可以被調整，詳細內容請參閱[配
 將武士刀放置在[武士刀刀架](Katana-Showcase)上，可使武士刀成為一種裝飾。
 
 ### 素質 (預設)
-類型     | 鋼刃   |
-:-------|:------:|
-攻擊傷害 |      8 |
-攻擊速度 |      2 |
-擊暈傷害 |      0 |
-擊暈冷卻 |     70 |
-閃瞬傷害 |     12 |
-閃瞬冷卻 |    120 |
+| 類型     | 鋼刃   |
+|:--------|:------:|
+| 攻擊傷害 |      8 |
+| 攻擊速度 |      2 |
+| 擊暈傷害 |      0 |
+| 擊暈冷卻 |     70 |
+| 閃瞬傷害 |     12 |
+| 閃瞬冷卻 |    120 |
 
 ## 小記
 * 進度視窗也有紀錄武士刀的各種資訊:  
-![](https://i.imgur.com/kxyedxF.png)
+<img src="https://i.imgur.com/kxyedxF.png" width="75%"/>
