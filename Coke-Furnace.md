@@ -56,5 +56,5 @@ There's only one recipe for the coke furnace.
 **注意!** 焦炭爐**無法**利用漏斗或投擲器達成自動化。
 
 ## 合成表
-焦炭爐唯有一個合成表。
+焦炭爐唯有一個合成表。  
 <img src="https://i.imgur.com/RtBzNrW.png" width="50%"/>
