@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/PAlJau7.png" width="50%"/><img src="https://i.imgur.com/1G1NF03.png" width="50%"/>
+<img src="https://i.imgur.com/PAlJau7.png" width="35%"/><img src="https://i.imgur.com/1G1NF03.png" width="35%"/>
 
 | Languages
 | ---------
@@ -15,7 +15,9 @@ Katana Showcase is a decoration that can display the katana on it.
 
 ## Obtaining
 ### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
-* Dark Oak Slab x 3
+Item          | Quantity |
+:-------------|:--------:|
+Dark Oak Slab |        3 |
 
 ### Command
 `/function galaxy:block/functional/get/katana_showcase-<type>`
@@ -33,7 +35,9 @@ Hold katana in your main-hand then press `Use` to put the katana on, use the [Wr
 
 ## 取得方式
 ### [高科技合成](Hi-Tech_Crafting_Table)
-* 黑橡木半磚 x 3
+物品      | 數量 |
+:---------|:----:|
+黑橡木半磚 |    3 |
 
 ### 指令
 `/function galaxy:block/functional/get/katana_showcase-<type>`
