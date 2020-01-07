@@ -25,7 +25,7 @@
 * [Config](Config)
 
 
-# Core/lib
+# Core/Lib
 > maybe someday will be independent.
 
 ## [Creative Utilities](CU)
