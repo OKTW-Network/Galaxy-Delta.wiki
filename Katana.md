@@ -1,4 +1,4 @@
-![](https://i.imgur.com/qLHj3QC.png)
+<img src="https://i.imgur.com/qLHj3QC.png" width="50%"/>
 
 | Languages
 | ---------
