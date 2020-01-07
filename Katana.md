@@ -14,11 +14,11 @@
 Katana is a type of melee weapon, its use is far more than normal attacks.
 
 ## Obtaining
-### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
+### [Hi-Tech Crafting](Hi-Tech-Crafting-Table)
 Item                       | Quantity |
 :--------------------------|:--------:|
 Stick                      |        2 |
-[Steel Ingot](Steel_Ingot) |        3 |
+[Steel Ingot](Steel-Ingot) |        3 |
 Gold Nugget                |        2 |
 Stripped Dark Oak Log      |        2 |
 
@@ -46,7 +46,7 @@ Flash forward and damage targets on the path.
 When off-hand holding the katana, draw out the blade and store back quickly.
 
 ### Decoration
-Katana can also become a decoration by putting it on the [Katana Showcase](Katana_Showcase).
+Katana can also become a decoration by putting it on the [Katana Showcase](Katana-Showcase).
 
 ### Quality (default)
 Type           | Katana |
@@ -71,11 +71,11 @@ Flash Cooldown |    120 |
 武士刀是一種近戰武器，它能做的事遠過於單調的普通攻擊。
 
 ## 取得方式
-### [高科技合成](Hi-Tech_Crafting_Table)
+### [高科技合成](Hi-Tech-Crafting-Table)
 Item                | 數量 |
 :-------------------|:----:|
 木棒                |    2 |
-[鋼錠](Steel_Ingot) |    3 |
+[鋼錠](Steel-Ingot) |    3 |
 金粒                |    2 |
 剝皮黑橡木原木       |    2 |
 
@@ -103,7 +103,7 @@ _武士刀的動作組幾乎全部都可以被調整，詳細內容請參閱[配
 非主要手拿著武士刀時，拔刀後迅速收回。
 
 ### 擺設裝飾
-將武士刀放置在[武士刀刀架](Katana_Showcase)上，可使武士刀成為一種裝飾。
+將武士刀放置在[武士刀刀架](Katana-Showcase)上，可使武士刀成為一種裝飾。
 
 ### 素質 (預設)
 類型     | 鋼刃   |
