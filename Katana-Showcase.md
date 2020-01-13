@@ -12,7 +12,7 @@
 Katana Showcase is a decoration that can display the katana on it.
 
 ## Obtaining
-### [Hi-Tech Crafting](Hi-Tech_Crafting_Table)
+### [Hi-Tech Crafting](Hi-Tech-Crafting-Table)
 | Item          | Quantity |
 |:--------------|:--------:|
 | Dark Oak Slab |        3 |
@@ -21,8 +21,8 @@ Katana Showcase is a decoration that can display the katana on it.
 `/function galaxy:block/functional/get/katana_showcase-<type>`
 
 ## Usage
-Hold katana in your main-hand then press `Use` to put the katana on, use the [Wrench](wrench) for adjustment.
-For dismantling, press `Sneak` and `Use` with the [Wrench](wrench).
+Hold katana in your main-hand then press `Use` to put the katana on, use the [wrench](wrench) for adjustment.
+For dismantling, press `Sneak` and `Use` with the [wrench](wrench).
 
 ---
 ###### 中文
@@ -31,7 +31,7 @@ For dismantling, press `Sneak` and `Use` with the [Wrench](wrench).
 武士刀刀架是一種用來展示武士刀的裝飾。
 
 ## 取得方式
-### [高科技合成](Hi-Tech_Crafting_Table)
+### [高科技合成](Hi-Tech-Crafting-Table)
 | 物品      | 數量 |
 |:----------|:----:|
 | 黑橡木半磚 |    3 |
