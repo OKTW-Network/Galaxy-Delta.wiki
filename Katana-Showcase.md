@@ -21,7 +21,8 @@ Katana Showcase is a decoration that can display the katana on it.
 `/function galaxy:block/functional/get/katana_showcase-<type>`
 
 ## Usage
-Hold katana in your main-hand then press `Use` to put the katana on, use the [Wrench](wrench) for dismantling.
+Hold katana in your main-hand then press `Use` to put the katana on, use the [Wrench](wrench) for adjustment.
+For dismantling, press `Sneak` and `Use` with the [Wrench](wrench).
 
 ---
 ###### 中文
@@ -39,4 +40,5 @@ Hold katana in your main-hand then press `Use` to put the katana on, use the [Wr
 `/function galaxy:block/functional/get/katana_showcase-<type>`
 
 ## 用途
-拿著你的武士刀並按下 `使用鍵` 來將其放置在刀架上，若要拆除刀架請使用[扳手](wrench)。
+拿著武士刀並按下 `使用鍵` 來將其放置在刀架上，對刀架使用[扳手](wrench)可調整武士刀的擺放方式。  
+若要拆除刀架請拿著[扳手](wrench)並按 `蹲下` 和 `使用鍵`。
