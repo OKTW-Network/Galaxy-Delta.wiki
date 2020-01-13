@@ -40,5 +40,5 @@ For dismantling, press `Sneak` and `Use` with the [Wrench](wrench).
 `/function galaxy:block/functional/get/katana_showcase-<type>`
 
 ## 用途
-拿著武士刀並按下 `使用鍵` 來將其放置在刀架上，對刀架使用[扳手](wrench)可調整武士刀的擺放方式。  
+拿著武士刀並對刀架按 `使用鍵` 來將其放置在刀架上，對刀架使用[扳手](wrench)可調整武士刀的擺放方式。  
 若要拆除刀架請拿著[扳手](wrench)並按 `蹲下` 和 `使用鍵`。
