@@ -7,7 +7,7 @@
 * Functional
     * [Elevator](Elevator)
 * Decoration
-    * [Katana Showcase](Katana-Showcase)
+    * [Katana Display Stand](Katana-Showcase)
 
 ### Tools
 * [Wrench](Wrench)
