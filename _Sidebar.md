@@ -4,7 +4,7 @@
 * [Hi-Tech Crafting Table](Hi-Tech-Crafting-Table)
 * [Coke Furnace](Coke-Furnace)
 * [Advanced Blast Furnace](Advanced-Blast-Furnace)
-* [Assembly Table](Assembly Table)
+* [Assembly Table](Assembly-Table)
 
 ### Interactive Blocks
 * [Elevator](Elevator)
