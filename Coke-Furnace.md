@@ -15,10 +15,10 @@ Coke furnace is a functional block used to smelt coal into [coke](Coke).
 ### [Hi-Tech Crafting](Hi-Tech-Crafting-Table)
 | Item         | Quantity |
 |:-------------|:--------:|
-| Clay (ball)  |       12 |
-| Sand         |        8 |
 | Furnace      |        1 |
-| Smooth Stone |        1 |
+| Smooth Stone |        2 |
+| Clay (Block) |        2 |
+| Sand         |        6 |
 
 ### Command
 `/function galaxy:block/machine/get/coke_furnace`
@@ -47,10 +47,10 @@ There's only one recipe for the coke furnace.
 ### [高科技合成](Hi-Tech-Crafting-Table)
 | 物品     | 數量 |
 |:---------|:----:|
-| 黏土球   |   12 |
-| 沙       |    8 |
 | 熔爐     |    1 |
-| 平滑石頭 |    1 |
+| 平滑石頭 |    2 |
+| 黏土(塊) |    2 |
+| 沙       |    6 |
 
 ### 指令
 `/function galaxy:block/machine/get/coke_furnace`
