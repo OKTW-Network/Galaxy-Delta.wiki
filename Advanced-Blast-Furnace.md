@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/QWVn9ek.png" width="40%"/>
+<img src="https://i.imgur.com/QWVn9ek.png" width="50%"/>
 
 | Languages
 | ---------
