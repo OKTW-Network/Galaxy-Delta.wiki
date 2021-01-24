@@ -21,14 +21,14 @@ Katana is a type of melee weapon, its use is far more than normal attacks.
 | Stripped Dark Oak Log      |        2 |
 
 ### Command
-`/function galaxy:weapon/katana/get/<type>`
+`/function galaxy:weapon/katana/give/<type>`
 
 ## Usage
 ### Attacking
 Pressing `attack` when holding the blade, just like the sword from vanilla Minecraft.
 
 ### Action/Skill
-_Katana actions are almost configurable, check out the [Config page](Config) for more information._
+*Katana's actions are almost configurable, check out the [Config](Config) page for more information.*
 
 #### Draw/Store
 Switch the status of katana.  
