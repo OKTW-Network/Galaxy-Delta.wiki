@@ -58,7 +58,7 @@ Katana can also become a decoration by putting it on the [Katana Display Stand](
 
 ## Trivia
 * The information of katana also document in the advancement window:  
-<img src="https://i.imgur.com/IcUAZoB.png" width="75%"/>
+<img src="https://i.imgur.com/8xQJwVU.png" width="75%"/>
 
 ---
 ###### 中文
@@ -115,4 +115,4 @@ Katana can also become a decoration by putting it on the [Katana Display Stand](
 
 ## 小記
 * 進度視窗也有紀錄武士刀的各種資訊:  
-<img src="https://i.imgur.com/kxyedxF.png" width="75%"/>
+<img src="https://i.imgur.com/6cnrbeq.png" width="75%"/>
