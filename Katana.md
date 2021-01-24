@@ -17,8 +17,8 @@ Katana is a type of melee weapon, its use is far more than normal attacks.
 |:---------------------------|:--------:|
 | Stick                      |        2 |
 | [Steel Ingot](Steel-Ingot) |        3 |
-| Gold Nugget                |        2 |
-| Stripped Dark Oak Log      |        2 |
+| Gold Nugget                |        4 |
+| Stripped Dark Oak Log      |        1 |
 
 ### Command
 `/function galaxy:weapon/katana/give/<type>`
@@ -74,8 +74,8 @@ Katana can also become a decoration by putting it on the [Katana Display Stand](
 |:--------------------|:----:|
 | 木棒                |    2 |
 | [鋼錠](Steel-Ingot) |    3 |
-| 金粒                |    2 |
-| 剝皮黑橡木原木       |    2 |
+| 金粒                |    4 |
+| 剝皮黑橡木原木       |    1 |
 
 ### 指令
 `/function galaxy:weapon/katana/give/<樣式>`
