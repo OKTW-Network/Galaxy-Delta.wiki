@@ -21,7 +21,7 @@ Coke furnace is a functional block used to smelt coal into [coke](Coke).
 | Sand         |        6 |
 
 ### Command
-`/function galaxy:block/machine/get/coke_furnace`
+`/function galaxy:block/give/coke_furnace`
 
 ## Usage
 Coke furnace is just working like the furnace from vanilla Minecraft, but the coke furnace has only one input slot to place material.
@@ -53,7 +53,7 @@ There's only one recipe for the coke furnace.
 | 沙       |    6 |
 
 ### 指令
-`/function galaxy:block/machine/get/coke_furnace`
+`/function galaxy:block/give/coke_furnace`
 
 ## 用途
 焦炭爐的運作方式幾乎和 Minecraft 的熔爐一樣，差別在於焦炭爐只有一個放置原料的輸入槽。  
