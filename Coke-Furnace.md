@@ -9,7 +9,7 @@
 ###### English
 
 # Coke Furnace
-Coke furnace is a block used to smelt coal into [coke](Coke).
+Coke furnace is a functional block used to smelt coal into [coke](Coke).
 
 ## Obtaining
 ### [Hi-Tech Crafting](Hi-Tech-Crafting-Table)
@@ -41,7 +41,7 @@ There's only one recipe for the coke furnace.
 ###### 中文
 
 # 焦炭爐
-焦炭爐是一種用來將煤炭熔煉成[焦炭](Coke)的方塊。
+焦炭爐是一種用來將煤炭熔煉成[焦炭](Coke)的功能性方塊。
 
 ## 取得方式
 ### [高科技合成](Hi-Tech-Crafting-Table)
