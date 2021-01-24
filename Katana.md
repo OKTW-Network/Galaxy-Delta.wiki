@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/qLHj3QC.png" width="80%"/>
+<img src="https://i.imgur.com/zgswYo9.png" width="50%"/>
 
 | Languages
 | ---------
@@ -32,8 +32,8 @@ _Katana actions are almost configurable, check out the [Config page](Config) for
 
 #### Draw/Store
 Switch the status of katana.  
-Pressing `Sneak` and `Use` While off-hand holding the katana will draw the blade out from scabbard,  
-Pressing `Sneak` and `Use` While off-hand holding the scabbard and main-hand holding the blade will store blade into the scabbard.
+Pressing `Sneak` and `Use` While off-hand holding the katana will draw the blade out from the scabbard,  
+Pressing `Sneak` and `Use` While off-hand holding the scabbard and main-hand holding the blade will store the blade into the scabbard.
 
 #### Stun
 Stun targets in front of you.  
@@ -41,10 +41,10 @@ Pressing `Use` While off-hand holding the scabbard and main-hand holding the bla
 
 #### Flash
 Flash forward and damage targets on the path.  
-When off-hand holding the katana, draw out the blade and store back quickly.
+When off-hand holding the katana, draw out the blade and store it back quickly.
 
 ### Decoration
-Katana can also become a decoration by putting it on the [Katana Showcase](Katana-Showcase).
+Katana can also become a decoration by putting it on the [Katana Display Stand](Katana-Display-Stand).
 
 ### Quality (default)
 | Type           | Katana |
@@ -78,30 +78,30 @@ Katana can also become a decoration by putting it on the [Katana Showcase](Katan
 | 剝皮黑橡木原木       |    2 |
 
 ### 指令
-`/function galaxy:weapon/katana/get/<樣式>`
+`/function galaxy:weapon/katana/give/<樣式>`
 
 ## 用途
 ### 攻擊
-拿著刀按下`攻擊鍵`，就跟 Minecraft 的劍一樣。
+拿著刀按下 `攻擊`。
 
 ### 動作/技能
-_武士刀的動作組幾乎全部都可以被調整，詳細內容請參閱[配置](Config)頁面。_
+*武士刀的動作組幾乎全部都可以被調整，詳細內容請參閱[配置](Config)頁面。*
 
 #### 拔/收刀
 切換攻擊狀態。  
-非主要手拿著武士刀時，按下 `蹲下鍵` 和 `使用鍵` 將會把刀從刀鞘中取出，  
-主要手拿著刀，非主要手拿著刀鞘時，按下 `蹲下鍵` 和 `使用鍵` 將會把手中的刀放入刀鞘。
+非主要手拿著武士刀時，按下 `蹲下` 和 `使用` 將會把刀從刀鞘中取出，  
+主要手拿著刀，非主要手拿著刀鞘時，按下 `蹲下` 和 `使用` 將會把手中的刀放入刀鞘。
 
 #### 擊暈
 擊暈前方目標。  
-主要手拿著刀，非主要手拿著刀鞘時，按下 `使用鍵`。
+主要手拿著刀，非主要手拿著刀鞘時，按下 `使用`。
 
 #### 閃瞬
 向前瞬間移動並傷害路徑上的目標。  
 非主要手拿著武士刀時，拔刀後迅速收回。
 
 ### 擺設裝飾
-將武士刀放置在[武士刀刀架](Katana-Showcase)上，可使武士刀成為一種裝飾。
+將武士刀放置在[刀架](Katana-Display-Stand)上，可使武士刀成為一種裝飾。
 
 ### 素質 (預設)
 | 類型     | 鋼刃   |
