@@ -21,7 +21,7 @@ Advanced blast furnace is a block used to smelt [coke](Coke) and iron ingot into
 | Block of Iron |        2 |
 
 ### Command
-`/function galaxy:block/machine/get/advanced_blast_furnace`
+`/function galaxy:block/give/advanced_blast_furnace`
 
 ## Usage
 Advanced blast furnace is just working like the furnace from vanilla Minecraft, but the advanced blast furnace has one input slot to place material, and one "fuel" slot to place "fuel".
@@ -53,7 +53,7 @@ There's only one recipe for the advanced blast furnace.
 | 鐵磚     |    2 |
 
 ### 指令
-`/function galaxy:block/machine/get/advanced_blast_furnace`
+`/function galaxy:block/give/advanced_blast_furnace`
 
 ## 用途
 煉鋼爐的運作方式幾乎和 Minecraft 的熔爐一樣，差別在於煉鋼爐的原料輸入槽只能放入鐵錠，而 "燃料" 槽只能放入[焦炭](Coke)。  
