@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/UI68TUH.png" width="50%"/>
+<img src="https://i.imgur.com/UI68TUH.png" width="60%"/>
 
 | Languages
 | ---------
