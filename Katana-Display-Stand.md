@@ -34,7 +34,7 @@ There are three types of item, but some of them can be placed to become a subtyp
 *Apply to any type of katana display stand*
 
 ### Command
-`/function galaxy:block/functional/get/katana_display_stand-<type>`
+`/function galaxy:entity/give/katana_display_stand-<type>`
 
 ## Usage
 Hold [katana](Katana) in the main-hand then press `Use` to put the katana on.  
