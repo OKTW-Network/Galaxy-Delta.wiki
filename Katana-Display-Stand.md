@@ -38,7 +38,7 @@ There are three types of item, but some of them can be placed to become a subtyp
 
 ## Usage
 Hold [katana](Katana) in the main-hand then press `Use` to put the katana on.  
-Hold [wrench](wrench) then press `Use` to adjust the posture of the katana, for dismantling, hold [crowbar](crowbar) then press `Sneak` and `Use`.
+Hold [wrench](Wrench) then press `Use` to adjust the posture of the katana, for dismantling, hold [crowbar](Crowbar) then press `Sneak` and `Use`.
 
 ---
 ###### 中文
@@ -72,4 +72,4 @@ Hold [wrench](wrench) then press `Use` to adjust the posture of the katana, for 
 
 ## 用途
 拿著[武士刀](Katana)並對刀架按 `使用` 來將其放置在刀架上。  
-手持[扳手](wrench)並按 `蹲下` 和 `使用` 可調整武士刀的擺放方式，若要拆除刀架請手持[翹棍](crowbar)並按 `蹲下` 和 `使用`。
+手持[扳手](Wrench)並按 `蹲下` 和 `使用` 可調整武士刀的擺放方式，若要拆除刀架請手持[翹棍](Crowbar)並按 `蹲下` 和 `使用`。
