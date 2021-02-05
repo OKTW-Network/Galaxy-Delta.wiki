@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/rqBOINb.png" width="50%"/>
+<img src="https://i.imgur.com/rqBOINb.png" width="60%"/>
 
 | Languages
 | ---------
@@ -28,7 +28,7 @@ The wrench is a type of tool used to adjust the states of the block and specific
 `/function galaxy:tool/give/wrench`
 
 ## Usage
-The wrench can be used to adjust the facing of the block or combine/separate chests.
+The wrench can be used to adjust the facing of the block or combine/separate chests.  
 Must `Sneak` while using the wrench.
 
 ### Block Facing and Rotate
